@@ -2,10 +2,10 @@ import React, { useEffect,useState  } from 'react'
 import { FaBackward, FaCamera, FaEye } from 'react-icons/fa6'
 import Header from '../components/Header'
 import { Link, useParams } from 'react-router-dom'
-import { viewBooksAPI } from '../../services/allAPI.JS'
+import { viewBooksAPI } from '../../services/allAPI.js'
 import axiosInstance from '../../api/axiosInstance'
 import {loadStripe} from '@stripe/stripe-js';
-import { buyBookAPI } from '../../services/allAPI.JS'
+import { buyBookAPI } from '../../services/allAPI.js'
 function View() {
 const {id}=useParams()
 const[modal,setModal]=useState(false)

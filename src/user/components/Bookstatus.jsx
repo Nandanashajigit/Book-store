@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
-import { getUserBooksAPI } from '../../services/allAPI.JS'
-import { deleteBooksAPI } from '../../services/allAPI.JS'
+import { deleteBooksAPI } from '../../services/allAPI.js'
+import { getUserBooksAPI } from '../../services/allAPI.js'
+
 function Bookstatus() {
   const[userBooks,setUserBooks]=useState([])
   const getUserBooks=async()=>{

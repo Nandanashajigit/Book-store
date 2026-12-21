@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react'
 import { FaPlus } from 'react-icons/fa'
 import {toast,ToastContainer} from 'react-toastify'
-import { addBookAPI } from '../../services/allAPI.JS'
+import { addBookAPI } from '../../services/allAPI.js'
 import useDebounce from '../../Hooks/useDebounce'
-import { generateAbstractAPI } from '../../services/allAPI.JS'
+import { generateAbstractAPI } from '../../services/allAPI.js'
 
 function Uploadbook() {
   const[bookDetails,setBookDetails]=useState({

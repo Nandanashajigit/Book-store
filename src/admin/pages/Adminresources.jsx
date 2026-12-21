@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react'
 import Adminheader from '../components/Adminheader'
 import Adminsidebar from '../components/Adminsidebar'
-import { adminAllBooksAPI } from '../../services/allAPI.JS'
-import { adminAllUsersAPI } from '../../services/allAPI.JS'
+import { adminAllBooksAPI } from '../../services/allAPI.js'
+import { adminAllUsersAPI } from '../../services/allAPI.js'
 import axiosInstance from '../../api/axiosInstance'
 import { toast, ToastContainer } from 'react-toastify'
-import { booksStatusAPI } from '../../services/allAPI.JS'
+import { booksStatusAPI } from '../../services/allAPI.js'
 
 function Adminresources() {
   const[currentTab,setCurrentTab]=useState(1)

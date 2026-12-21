@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { FaPen } from 'react-icons/fa';
 import { FaX } from 'react-icons/fa6';
 import {toast,ToastContainer} from 'react-toastify'
-import { updateUserAPI } from '../../services/allAPI.JS';
+import { updateUserAPI } from '../../services/allAPI.js';
 import axiosInstance from '../../api/axiosInstance';
 import { useNavigate } from 'react-router-dom'
 

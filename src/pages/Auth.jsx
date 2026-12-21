@@ -4,9 +4,9 @@ import { FaEye, FaEyeSlash, FaUser } from 'react-icons/fa6'
 import {useFormik } from 'formik'
 import * as Yup from 'yup'
 import {toast,ToastContainer} from 'react-toastify'
-import { registerAPI,loginAPI } from '../services/allAPI.JS'
+import { registerAPI,loginAPI } from '../services/allAPI.js'
  import {jwtDecode} from 'jwt-decode'
-import { googleLoginAPI } from '../services/allAPI.JS'
+import { googleLoginAPI } from '../services/allAPI.js'
 import { GoogleLogin } from '@react-oauth/google'
 function Auth({register}) {
 

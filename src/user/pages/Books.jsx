@@ -2,7 +2,8 @@ import React, { useContext, useEffect, useState } from 'react'
 import Header from '../components/Header'
 import { FaBars } from 'react-icons/fa6'
 import { Link } from 'react-router-dom'
-import { getAllBooksAPI } from '../../services/allAPI.JS'
+import { getAllBooksAPI } from '../../services/allAPI.js'
+
 import { searchContext } from '../../contextAPI/ShareContext';
 
 function Books() {

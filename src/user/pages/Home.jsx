@@ -2,7 +2,7 @@ import React, { useContext, useEffect, useState } from 'react'
 import Header from '../components/Header'
 import { FaSearch } from 'react-icons/fa'
 import { Link,useNavigate  } from 'react-router-dom'
-import { getHomeBooksAPI } from '../../services/allAPI.JS'
+import { getHomeBooksAPI } from '../../services/allAPI.js'
 import { toast, ToastContainer } from 'react-toastify'
 import { searchContext } from '../../contextAPI/ShareContext';
 

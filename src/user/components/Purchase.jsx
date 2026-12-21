@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import { getPurchasedBooksAPI } from '../../services/allAPI.JS'
+import { getPurchasedBooksAPI } from '../../services/allAPI.js'
 
 function Purchase() {
 

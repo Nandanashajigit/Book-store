@@ -78,7 +78,7 @@ import Adminheader from '../components/Adminheader'
 import Adminsidebar from '../components/Adminsidebar'
 import { FaPen } from 'react-icons/fa6'
 import { toast, ToastContainer } from 'react-toastify'
-import { updateUserAPI } from '../../services/allAPI.JS'
+import { updateUserAPI } from '../../services/allAPI.js'
 import axiosInstance from '../../api/axiosInstance'
 
 function Adminsettings() {
